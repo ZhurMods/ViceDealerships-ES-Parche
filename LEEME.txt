@@ -1,0 +1,49 @@
+================================================================================
+  ViceDealerships en español + arreglo de compra  (PARCHE)  v1.0
+================================================================================
+
+CRÉDITOS
+- Mod original "ViceDealerships – Buy Cars at Dealerships": Quiq_Ovel
+    https://gta6-mods.fr/es/vicedealerships-buy-cars-at-dealerships-in-world-story-save/
+    https://libertycity.net/files/gta-6/250485-vicedealerships-buy-cars-directly-at.html
+- Parche (traducción al español y arreglo de la compra): rakkotechdev
+- Todo el mérito del mod es de Quiq_Ovel. Este paquete NO trae archivos suyos:
+  solo cambia, en tu PC, el mod original que descargues de su página.
+
+QUÉ HACE
+- Todos los textos del mod en español (el original trae alemán e inglés):
+  carteles, catálogo, categorías, avisos y nombres de los concesionarios.
+- Arregla la compra: con algunas versiones de ViceHook.dll (la de Kerosene)
+  el auto comprado no aparecía. El parche hace que el auto se cree a través
+  de VISE, así que la compra funciona con o sin ViceHook.dll.
+
+REQUISITOS
+- El mod original ViceDealerships de Quiq_Ovel (enlaces arriba). El parche se
+  hizo para el archivo vicedealerships-pokupka-mashin-v_1797606118_299688.zip;
+  si el autor lo actualiza, el parche avisa y no toca nada.
+- VODKA + VISE (probado con VISE 0.9.0 y 0.9.5).
+- Python 3 para aplicar el parche (https://www.python.org/downloads/, marca
+  "Add Python to PATH"). Solo hace falta una vez.
+
+INSTALACIÓN
+1. Descarga el mod original de Quiq_Ovel y descomprímelo en una carpeta.
+2. Descomprime este parche EN ESA MISMA CARPETA (junto a INSTALL.bat y files).
+3. Ejecuta APLICAR_PARCHE.bat. Debe decir "[OK] Plugin en español".
+   (Guarda copias del original como .original por si quieres volver atrás.)
+4. Ejecuta el INSTALL.bat del mod original: copia el plugin a tu VODKA.
+5. En VODKA Launcher, en Mods -> VISE -> Plugins, comprueba que
+   "ViceDealerships.asi" esté activado, e inicia el juego.
+
+DESINSTALAR / VOLVER AL ORIGINAL
+- Renombra ViceDealerships.asi.original a ViceDealerships.asi (y lo mismo con
+  el .ini) y vuelve a ejecutar INSTALL.bat, o borra plugins\ViceDealerships.asi
+  de tu carpeta de VODKA.
+
+NOTAS
+- Después de comprar un auto, llévalo a Pay 'n' Spray y regístralo (no está
+  incluido en el precio) para que aparezca en tu app Scooter Bros.
+- Controles: [E]/[ENTER] comprar o abrir catálogo, [ESC] cerrar,
+  [Flechas] elegir categoría y vehículo.
+- Es para un port NO oficial de GTA VI en PC: puede fallar. No incluye archivos
+  de Rockstar Games ni del port.
+================================================================================
